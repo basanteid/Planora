@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>/login</loc></url>
+  <url><loc>/register</loc></url>
+  <url><loc>/dashboard</loc></url>
+  <url><loc>/projects</loc></url>
+  <url><loc>/tasks</loc></url>
+  <url><loc>/clients</loc></url>
+  <url><loc>/notes</loc></url>
+  <url><loc>/analytics</loc></url>
+  <url><loc>/settings</loc></url>
+  <url><loc>/profile</loc></url>
+</urlset>
