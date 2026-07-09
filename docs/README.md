@@ -84,5 +84,5 @@ planora/
 
 ## Links
 
-- **Live Demo:** [planora-saas.lovable.app](https://planora-saas.lovable.app)
-- **In-App Docs:** [/docs](https://planora-saas.lovable.app/docs)
+- **Live Demo:** [Planora](https://planora-omega-blue.vercel.app/)
+- **In-App Docs:** [/docs](https://planora-omega-blue.vercel.app/docs)
