@@ -250,7 +250,7 @@ export const useStore = create<AppState>()(
         currentWorkspaceId: s.currentWorkspaceId === id ? null : s.currentWorkspaceId,
         projects: s.projects.filter(x => x.workspaceId !== id),
         tasks: s.tasks.filter(x => x.workspaceId !== id),
-        appointments: s.appointments.filter(x => x.workspaceId !== id),
+        appointments: (s.appointments || []).filter(x => x.workspaceId !== id),
       })),
       setCurrentWorkspace: (id) => set({ currentWorkspaceId: id }),
 

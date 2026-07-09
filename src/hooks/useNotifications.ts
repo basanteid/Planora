@@ -3,7 +3,7 @@ import { useStore } from '@/store/useStore';
 import { isBefore, addDays, addMinutes, addHours, isToday, startOfDay, format } from 'date-fns';
 
 export function useNotificationEngine() {
-  const { tasks, projects, milestones, assignments, subjects, appointments, currentWorkspaceId, notifications, addNotification } = useStore();
+  const { tasks = [], projects = [], milestones = [], assignments = [], subjects = [], appointments = [], currentWorkspaceId, notifications = [], addNotification } = useStore();
   const lastCheck = useRef<string>('');
   const intervalRef = useRef<ReturnType<typeof setInterval> | null>(null);
 
